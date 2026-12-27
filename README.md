@@ -1,6 +1,8 @@
 # Mohamed Abdelmotaal
 
-AI automation builder working with n8n and AI, based in Egypt. I build workflows that read email and documents, take orders in chat, and put clean data where a person can actually use it.
+AI automation builder working with n8n and AI, based in Egypt.
+
+**Portfolio with demo videos and live demo: [moham-mm.github.io/portfolio](https://moham-mm.github.io/portfolio/)** I build workflows that read email and documents, take orders in chat, and put clean data where a person can actually use it.
 
 Languages and translation student, self-taught in automation. I work in Arabic and English.
 
